@@ -1,0 +1,29 @@
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.6), R (<= 4.6.99)
+Imports: tools, utils
+License: GPL-3
+MD5sum: 6ce1b6ab9e7c116972421e50d48e10d4
+Sha256: 61e18cf006d7898a18950dc4ec81ac40b1dc115376f0204465fe7c6ad0a4802e
+NeedsCompilation: no
+Built: R 4.6.2; aarch64-apple-darwin23; 2026-12-05 14:52:32 UTC; unix
+File: pak_0.11.2.9000_R-4-6_aarch64-darwin23.tgz
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:61e18cf006d7898a18950dc4ec81ac40b1dc115376f0204465fe7c6ad0a4802e
+OS: darwin23
+Arch: aarch64
+Path: ../../../../../darwin23/aarch64
+
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.7), R (<= 10.0.0)
+Imports: tools, utils
+License: GPL-3
+MD5sum: 0ff3786fa97510997f995bb9c43ad82a
+Sha256: 16d311413e2abf8d153b035311dda461c8679424dfa1f14ee0e09a78d49f61f1
+NeedsCompilation: no
+Built: R 4.7.0; aarch64-apple-darwin23; 2026-12-05 14:54:04 UTC; unix
+File: pak_0.11.2.9000_R-4-7_aarch64-darwin23.tgz
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:16d311413e2abf8d153b035311dda461c8679424dfa1f14ee0e09a78d49f61f1
+OS: darwin23
+Arch: aarch64
+Path: ../../../../../darwin23/aarch64
