@@ -1,0 +1,149 @@
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 3.5), R (<= 3.5.99)
+Imports: tools, utils
+License: GPL-3
+MD5sum: 3165b1544304f998b1d38edccd0a7e45
+Sha256: 1dfd45e07724fc51949e0acb6e5831bc10d2ef41b835ffe3aedc0a486e8c1d6b
+NeedsCompilation: no
+Built: R 3.5.3; x86_64-w64-mingw32; 2026-12-11 22:22:46 UTC; windows
+File: pak_0.11.2.9000_R-3-5_x86_64-mingw32.zip
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:1dfd45e07724fc51949e0acb6e5831bc10d2ef41b835ffe3aedc0a486e8c1d6b
+OS: mingw32
+Arch: x86_64
+Path: ../../../../../../../mingw32/x86_64
+
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 3.6), R (<= 3.6.99)
+Imports: tools, utils
+License: GPL-3
+MD5sum: 32608136c45f36cab845a3e2842bb0e5
+Sha256: 4d45272f3286482c7b10e1de9ac6a3de31ac9b51f044f47f7947f5a57b8a473a
+NeedsCompilation: no
+Built: R 3.6.3; x86_64-w64-mingw32; 2026-12-11 22:27:12 UTC; windows
+File: pak_0.11.2.9000_R-3-6_x86_64-mingw32.zip
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:4d45272f3286482c7b10e1de9ac6a3de31ac9b51f044f47f7947f5a57b8a473a
+OS: mingw32
+Arch: x86_64
+Path: ../../../../../../../mingw32/x86_64
+
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.0), R (<= 4.0.99)
+Imports: tools, utils
+License: GPL-3
+MD5sum: e194cb86a3b2c24e21133a4a7de3eb45
+Sha256: 6fcfe5c0c66f833f0cfe3fe26ec2f7131aecb0f1590db9ae012ae7c27304e6b8
+NeedsCompilation: no
+Built: R 4.0.5; x86_64-w64-mingw32; 2026-12-11 22:29:06 UTC; windows
+File: pak_0.11.2.9000_R-4-0_x86_64-mingw32.zip
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:6fcfe5c0c66f833f0cfe3fe26ec2f7131aecb0f1590db9ae012ae7c27304e6b8
+OS: mingw32
+Arch: x86_64
+Path: ../../../../../../../mingw32/x86_64
+
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.1), R (<= 4.1.99)
+Imports: tools, utils
+License: GPL-3
+MD5sum: b4b9f7886d0ebd9551b88de2f23dbd75
+Sha256: 4c2de498adbcd257d71a8f264fd6074443ee62c3c7ae71eed58c59194406917c
+NeedsCompilation: no
+Built: R 4.1.3; x86_64-w64-mingw32; 2026-12-11 22:22:32 UTC; windows
+File: pak_0.11.2.9000_R-4-1_x86_64-mingw32.zip
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:4c2de498adbcd257d71a8f264fd6074443ee62c3c7ae71eed58c59194406917c
+OS: mingw32
+Arch: x86_64
+Path: ../../../../../../../mingw32/x86_64
+
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.2), R (<= 4.2.99)
+Imports: tools, utils
+License: GPL-3
+MD5sum: 90fd5ca5fce895d3f29476d4342b96df
+Sha256: 513d1c75b445cf4f64ad9ea07c56f840086d56b92e00f70976fa6cbef95d7473
+NeedsCompilation: no
+Built: R 4.2.3; x86_64-w64-mingw32; 2026-12-11 22:23:44 UTC; windows
+File: pak_0.11.2.9000_R-4-2_x86_64-mingw32.zip
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:513d1c75b445cf4f64ad9ea07c56f840086d56b92e00f70976fa6cbef95d7473
+OS: mingw32
+Arch: x86_64
+Path: ../../../../../../../mingw32/x86_64
+
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.3), R (<= 4.3.99)
+Imports: tools, utils
+License: GPL-3
+MD5sum: 16ed1a5ce0a7075047253f46e8abce3c
+Sha256: 6211a05b7b23c49051ad7bd0c5dc5f4e88bcbe7a5386a46f83dca7e6c20dd251
+NeedsCompilation: no
+Built: R 4.3.3; x86_64-w64-mingw32; 2026-12-11 22:26:21 UTC; windows
+File: pak_0.11.2.9000_R-4-3_x86_64-mingw32.zip
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:6211a05b7b23c49051ad7bd0c5dc5f4e88bcbe7a5386a46f83dca7e6c20dd251
+OS: mingw32
+Arch: x86_64
+Path: ../../../../../../../mingw32/x86_64
+
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.4), R (<= 4.4.99)
+Imports: tools, utils
+License: GPL-3
+MD5sum: 941250be97584ca58884a099b3245233
+Sha256: 7e358524a0df9abd744a71fd2c779ce6441d35b4c47cd1aed191bd23ecab3b0b
+NeedsCompilation: no
+Built: R 4.4.3; x86_64-w64-mingw32; 2026-12-11 22:28:44 UTC; windows
+File: pak_0.11.2.9000_R-4-4_x86_64-mingw32.zip
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:7e358524a0df9abd744a71fd2c779ce6441d35b4c47cd1aed191bd23ecab3b0b
+OS: mingw32
+Arch: x86_64
+Path: ../../../../../../../mingw32/x86_64
+
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.5), R (<= 4.5.99)
+Imports: tools, utils
+License: GPL-3
+MD5sum: 621e88d2be702469e7d0b071188c6c53
+Sha256: 29ad537949197b148834902a01a9a2eefe93154d39a08212d3ca1ca0779de1b0
+NeedsCompilation: no
+Built: R 4.5.3; x86_64-w64-mingw32; 2026-12-11 22:21:49 UTC; windows
+File: pak_0.11.2.9000_R-4-5_x86_64-mingw32.zip
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:29ad537949197b148834902a01a9a2eefe93154d39a08212d3ca1ca0779de1b0
+OS: mingw32
+Arch: x86_64
+Path: ../../../../../../../mingw32/x86_64
+
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.6), R (<= 4.6.99)
+Imports: tools, utils
+License: GPL-3
+MD5sum: c067b651e8e8d5d0f7f4cf42dcc927e5
+Sha256: e98d462972c543a7552222be5424f7ec920911a0d3d25fa777b28035ad123a49
+NeedsCompilation: no
+Built: R 4.6.2; x86_64-w64-mingw32; 2026-12-11 22:29:11 UTC; windows
+File: pak_0.11.2.9000_R-4-6_x86_64-mingw32.zip
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:e98d462972c543a7552222be5424f7ec920911a0d3d25fa777b28035ad123a49
+OS: mingw32
+Arch: x86_64
+Path: ../../../../../../../mingw32/x86_64
+
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.7), R (<= 10.0.0)
+Imports: tools, utils
+License: GPL-3
+MD5sum: d0ed834bca01d0c2847258927daa806f
+Sha256: 5a7e59eba634b73f4530ddfbea24d061fe60678b39451e7f8151b32bef5e7f4c
+NeedsCompilation: no
+Built: R 4.7.0; x86_64-w64-mingw32; 2026-12-11 22:23:37 UTC; windows
+File: pak_0.11.2.9000_R-4-7_x86_64-mingw32.zip
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:5a7e59eba634b73f4530ddfbea24d061fe60678b39451e7f8151b32bef5e7f4c
+OS: mingw32
+Arch: x86_64
+Path: ../../../../../../../mingw32/x86_64
