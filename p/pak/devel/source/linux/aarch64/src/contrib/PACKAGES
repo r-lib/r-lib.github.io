@@ -1,0 +1,149 @@
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 3.5), R (<= 3.5.99)
+Imports: tools, utils
+License: GPL-3
+MD5sum: 8abfbe828e612a155d3d3559ffea0012
+Sha256: b8d85eb11965b36f0486fdb9833867079a64d56c6fa59795f544bf995cd945c3
+NeedsCompilation: no
+Built: R 3.5.3; aarch64-unknown-linux-gnu; 2026-12-18 11:41:30 UTC; unix
+File: pak_0.11.2.9000_R-3-5_aarch64-linux-gnu.tar.gz
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:b8d85eb11965b36f0486fdb9833867079a64d56c6fa59795f544bf995cd945c3
+OS: linux-gnu
+Arch: aarch64
+Path: ../../../../../linux-gnu/aarch64
+
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 3.6), R (<= 3.6.99)
+Imports: tools, utils
+License: GPL-3
+MD5sum: 6d3efcf2c62228238350854a60f66e8d
+Sha256: 6a3ecc4a8fbc995e02106e1757421fab56ded71677493b150c2372b1eb957919
+NeedsCompilation: no
+Built: R 3.6.3; aarch64-unknown-linux-gnu; 2026-12-18 11:38:54 UTC; unix
+File: pak_0.11.2.9000_R-3-6_aarch64-linux-gnu.tar.gz
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:6a3ecc4a8fbc995e02106e1757421fab56ded71677493b150c2372b1eb957919
+OS: linux-gnu
+Arch: aarch64
+Path: ../../../../../linux-gnu/aarch64
+
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.0), R (<= 4.0.99)
+Imports: tools, utils
+License: GPL-3
+MD5sum: 7e3b1aae85786fdc4cb58e4f85d6324a
+Sha256: f64205cc8f450fdac788d237c613febfd3d0ba2cf0920a0dcc5390f34e3cdbc1
+NeedsCompilation: no
+Built: R 4.0.5; aarch64-unknown-linux-gnu; 2026-12-18 11:44:52 UTC; unix
+File: pak_0.11.2.9000_R-4-0_aarch64-linux-gnu.tar.gz
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:f64205cc8f450fdac788d237c613febfd3d0ba2cf0920a0dcc5390f34e3cdbc1
+OS: linux-gnu
+Arch: aarch64
+Path: ../../../../../linux-gnu/aarch64
+
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.1), R (<= 4.1.99)
+Imports: tools, utils
+License: GPL-3
+MD5sum: bf65db419e359316a6108992b73bdbb6
+Sha256: b2a69c0c5eb5a7f580dd6dacaced86dfc3e780302338b55ca88c868c1cfbf504
+NeedsCompilation: no
+Built: R 4.1.3; aarch64-unknown-linux-gnu; 2026-12-18 11:38:46 UTC; unix
+File: pak_0.11.2.9000_R-4-1_aarch64-linux-gnu.tar.gz
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:b2a69c0c5eb5a7f580dd6dacaced86dfc3e780302338b55ca88c868c1cfbf504
+OS: linux-gnu
+Arch: aarch64
+Path: ../../../../../linux-gnu/aarch64
+
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.2), R (<= 4.2.99)
+Imports: tools, utils
+License: GPL-3
+MD5sum: 56f246d333cf500bf4b9499e06663040
+Sha256: d30769933b40fab61d2d812216a521cf6bfe074ba201951fe40339d90f3bc7c7
+NeedsCompilation: no
+Built: R 4.2.3; aarch64-unknown-linux-gnu; 2026-12-18 11:43:56 UTC; unix
+File: pak_0.11.2.9000_R-4-2_aarch64-linux-gnu.tar.gz
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:d30769933b40fab61d2d812216a521cf6bfe074ba201951fe40339d90f3bc7c7
+OS: linux-gnu
+Arch: aarch64
+Path: ../../../../../linux-gnu/aarch64
+
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.3), R (<= 4.3.99)
+Imports: tools, utils
+License: GPL-3
+MD5sum: fccd6a8ea4e39045fb31b5add7e4cc25
+Sha256: a77ad830b00842067187121057238b84ad02517b306cea76da742a20544c3fae
+NeedsCompilation: no
+Built: R 4.3.3; aarch64-unknown-linux-gnu; 2026-12-18 11:42:16 UTC; unix
+File: pak_0.11.2.9000_R-4-3_aarch64-linux-gnu.tar.gz
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:a77ad830b00842067187121057238b84ad02517b306cea76da742a20544c3fae
+OS: linux-gnu
+Arch: aarch64
+Path: ../../../../../linux-gnu/aarch64
+
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.4), R (<= 4.4.99)
+Imports: tools, utils
+License: GPL-3
+MD5sum: 55254436cdbfdef16213fbe1f209900a
+Sha256: c8d0dfc823eda734c9264f3196bf75959b4732a99a1bbf21dd8c9f75c644d3df
+NeedsCompilation: no
+Built: R 4.4.3; aarch64-unknown-linux-gnu; 2026-12-18 11:42:17 UTC; unix
+File: pak_0.11.2.9000_R-4-4_aarch64-linux-gnu.tar.gz
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:c8d0dfc823eda734c9264f3196bf75959b4732a99a1bbf21dd8c9f75c644d3df
+OS: linux-gnu
+Arch: aarch64
+Path: ../../../../../linux-gnu/aarch64
+
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.5), R (<= 4.5.99)
+Imports: tools, utils
+License: GPL-3
+MD5sum: abda207de3d79b728639e5172b29daf7
+Sha256: 517011dc0b2559528c2ff946e63e6ef17c4660386e878b45ffa988a48b5c8218
+NeedsCompilation: no
+Built: R 4.5.3; aarch64-unknown-linux-gnu; 2026-12-18 11:40:53 UTC; unix
+File: pak_0.11.2.9000_R-4-5_aarch64-linux-gnu.tar.gz
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:517011dc0b2559528c2ff946e63e6ef17c4660386e878b45ffa988a48b5c8218
+OS: linux-gnu
+Arch: aarch64
+Path: ../../../../../linux-gnu/aarch64
+
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.6), R (<= 4.6.99)
+Imports: tools, utils
+License: GPL-3
+MD5sum: df4d0a1cb8f0a5eaefef404d99f610f3
+Sha256: 002fc316e1304be47f7d2b2398688ee6f591249b8e1dc0dddfb0f7d87c26f54d
+NeedsCompilation: no
+Built: R 4.6.1; aarch64-unknown-linux-gnu; 2026-12-18 11:42:20 UTC; unix
+File: pak_0.11.2.9000_R-4-6_aarch64-linux-gnu.tar.gz
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:002fc316e1304be47f7d2b2398688ee6f591249b8e1dc0dddfb0f7d87c26f54d
+OS: linux-gnu
+Arch: aarch64
+Path: ../../../../../linux-gnu/aarch64
+
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.7), R (<= 10.0.0)
+Imports: tools, utils
+License: GPL-3
+MD5sum: d1f474a5cfe00b6ca678637456adc773
+Sha256: d24ccfd92f2321ef0541886a1d73330fa2beaac48e2da3183a4b7a2140740b49
+NeedsCompilation: no
+Built: R 4.7.0; aarch64-unknown-linux-gnu; 2026-12-18 11:43:42 UTC; unix
+File: pak_0.11.2.9000_R-4-7_aarch64-linux-gnu.tar.gz
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:d24ccfd92f2321ef0541886a1d73330fa2beaac48e2da3183a4b7a2140740b49
+OS: linux-gnu
+Arch: aarch64
+Path: ../../../../../linux-gnu/aarch64
