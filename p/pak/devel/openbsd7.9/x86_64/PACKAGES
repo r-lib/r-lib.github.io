@@ -1,0 +1,13 @@
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.5), R (<= 10.0.0)
+Imports: tools, utils
+License: GPL-3
+MD5sum: e2eaa6480f09552072c4ad7e5fec9ffc
+Sha256: 3d1b843fc791fc1bf4487b84c504bca40e61d4ed2dc968f188337c1519ec5767
+NeedsCompilation: no
+Built: R 4.5.2; x86_64-unknown-openbsd7.9; 2026-12-18 11:35:59 UTC; unix
+File: pak_0.11.2.9000_R-4-5_x86_64-openbsd7.9.tar.gz
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:3d1b843fc791fc1bf4487b84c504bca40e61d4ed2dc968f188337c1519ec5767
+OS: openbsd7.9
+Arch: x86_64

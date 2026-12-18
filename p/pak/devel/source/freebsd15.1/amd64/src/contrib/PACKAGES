@@ -1,0 +1,14 @@
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.6), R (<= 10.0.0)
+Imports: tools, utils
+License: GPL-3
+MD5sum: 320fb576eb05c3ad60ec2d8cf5c6b099
+Sha256: 5e558a568cfdb5c1858542a024a09c1fcd324bca93a542065f100f6a183828b4
+NeedsCompilation: no
+Built: R 4.6.2; x86_64-portbld-freebsd15.1; 2026-12-18 11:36:40 UTC; unix
+File: pak_0.11.2.9000_R-4-6_x86_64-freebsd15.1.tar.gz
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:5e558a568cfdb5c1858542a024a09c1fcd324bca93a542065f100f6a183828b4
+OS: freebsd15.1
+Arch: x86_64
+Path: ../../../../../freebsd15.1/x86_64
