@@ -1,0 +1,59 @@
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.6), R (<= 4.6.99)
+Imports: tools, utils
+License: GPL-3
+MD5sum: 35f01a8a6aceafa385aa160620e930eb
+Sha256: 6bcfa122dbbdad7557991254e7d168d8bce036ea4286fd816e71239a8b4a5207
+NeedsCompilation: no
+Built: R 4.6.2; aarch64-w64-mingw32; 2026-12-26 12:00:39 UTC; windows
+File: pak_0.11.2.9000-4-6.zip
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:6bcfa122dbbdad7557991254e7d168d8bce036ea4286fd816e71239a8b4a5207
+OS: mingw32
+Arch: aarch64
+Path: ../../../../../mingw32/aarch64
+
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.4), R (<= 4.4.99)
+Imports: tools, utils
+License: GPL-3
+MD5sum: d4ac6b3c1db36df0a78323423fc5f229
+Sha256: ab913b9153d60f8861920adb684292cbe2fc12720730695cda5642dd79099764
+NeedsCompilation: no
+Built: R 4.4.3; aarch64-w64-mingw32; 2026-12-26 12:01:01 UTC; windows
+File: pak_0.11.2.9000-4-4.zip
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:ab913b9153d60f8861920adb684292cbe2fc12720730695cda5642dd79099764
+OS: mingw32
+Arch: aarch64
+Path: ../../../../../mingw32/aarch64
+
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.5), R (<= 4.5.99)
+Imports: tools, utils
+License: GPL-3
+MD5sum: d61536c61b4b1618b3a13b6c9a2004d9
+Sha256: d0abcc50e7fe4746b3351ce7705a1a10b6624fc1f73198bcb5b34a991c70831a
+NeedsCompilation: no
+Built: R 4.5.3; aarch64-w64-mingw32; 2026-12-26 12:00:56 UTC; windows
+File: pak_0.11.2.9000-4-5.zip
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:d0abcc50e7fe4746b3351ce7705a1a10b6624fc1f73198bcb5b34a991c70831a
+OS: mingw32
+Arch: aarch64
+Path: ../../../../../mingw32/aarch64
+
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.7), R (<= 10.0.0)
+Imports: tools, utils
+License: GPL-3
+MD5sum: 9f6b69b06c8322f820c590d7434d75f9
+Sha256: 753f3b06c09fe4dba684798aadf502c6b066384edbb18276be30a96147952d1a
+NeedsCompilation: no
+Built: R 4.7.0; aarch64-w64-mingw32; 2026-12-26 12:04:04 UTC; windows
+File: pak_0.11.2.9000-4-7.zip
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:753f3b06c09fe4dba684798aadf502c6b066384edbb18276be30a96147952d1a
+OS: mingw32
+Arch: aarch64
+Path: ../../../../../mingw32/aarch64
