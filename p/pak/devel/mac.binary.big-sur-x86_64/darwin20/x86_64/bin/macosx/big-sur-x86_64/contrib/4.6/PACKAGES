@@ -1,0 +1,74 @@
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.3), R (<= 4.3.99)
+Imports: tools, utils
+License: GPL-3
+MD5sum: 78fbdceda09a1c8758bb5248ca667aba
+Sha256: 418dca4af1d5419dd5a81494a6f0a117f32225c30157b1b107aa302e9e166335
+NeedsCompilation: no
+Built: R 4.3.3; x86_64-apple-darwin20; 2027-01-02 12:53:25 UTC; unix
+File: pak_0.11.2.9000_R-4-3_x86_64-darwin20.tgz
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:418dca4af1d5419dd5a81494a6f0a117f32225c30157b1b107aa302e9e166335
+OS: darwin20
+Arch: x86_64
+Path: ../../../../../../../../darwin20/x86_64
+
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.4), R (<= 4.4.99)
+Imports: tools, utils
+License: GPL-3
+MD5sum: 60d4139a0aff06189e46330748e42268
+Sha256: cb81f65e92551fc8b386d16502d8909ac4d31324c0460f15d00cf5378570e616
+NeedsCompilation: no
+Built: R 4.4.3; x86_64-apple-darwin20; 2027-01-02 13:06:00 UTC; unix
+File: pak_0.11.2.9000_R-4-4_x86_64-darwin20.tgz
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:cb81f65e92551fc8b386d16502d8909ac4d31324c0460f15d00cf5378570e616
+OS: darwin20
+Arch: x86_64
+Path: ../../../../../../../../darwin20/x86_64
+
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.5), R (<= 4.5.99)
+Imports: tools, utils
+License: GPL-3
+MD5sum: 49abe321b81e244cb6b06f44ce78ba10
+Sha256: ed654aa52610c82a94bfdbc8e581851929a1b1f7fea25f70001b9ba42c7ae584
+NeedsCompilation: no
+Built: R 4.5.3; x86_64-apple-darwin20; 2027-01-02 12:39:57 UTC; unix
+File: pak_0.11.2.9000_R-4-5_x86_64-darwin20.tgz
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:ed654aa52610c82a94bfdbc8e581851929a1b1f7fea25f70001b9ba42c7ae584
+OS: darwin20
+Arch: x86_64
+Path: ../../../../../../../../darwin20/x86_64
+
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.6), R (<= 4.6.99)
+Imports: tools, utils
+License: GPL-3
+MD5sum: 2dda812569274e1686ecaba78e8d3e37
+Sha256: 557ba1e0ce5149eb99b2a03df8116b89e6a5e22045f0fb86e9cedb6f98d8e93e
+NeedsCompilation: no
+Built: R 4.6.2; x86_64-apple-darwin20; 2027-01-02 13:06:51 UTC; unix
+File: pak_0.11.2.9000_R-4-6_x86_64-darwin20.tgz
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:557ba1e0ce5149eb99b2a03df8116b89e6a5e22045f0fb86e9cedb6f98d8e93e
+OS: darwin20
+Arch: x86_64
+Path: ../../../../../../../../darwin20/x86_64
+
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.7), R (<= 10.0.0)
+Imports: tools, utils
+License: GPL-3
+MD5sum: 70dd8ba33d6988037c30efee6f224b95
+Sha256: 47dc4aa66e2457e1d7023bfe4d14a1c9b6348fa8761c76ee758e2586277f8098
+NeedsCompilation: no
+Built: R 4.7.0; x86_64-apple-darwin20; 2027-01-02 12:52:23 UTC; unix
+File: pak_0.11.2.9000_R-4-7_x86_64-darwin20.tgz
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:47dc4aa66e2457e1d7023bfe4d14a1c9b6348fa8761c76ee758e2586277f8098
+OS: darwin20
+Arch: x86_64
+Path: ../../../../../../../../darwin20/x86_64
