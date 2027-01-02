@@ -1,0 +1,59 @@
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.6), R (<= 4.6.99)
+Imports: tools, utils
+License: GPL-3
+MD5sum: 40eb946282d859269cc0632606a17763
+Sha256: 4f327cffd294b1f0a45c2b4f9d1fd29bd030619f7d6f70a9770f60e38a541180
+NeedsCompilation: no
+Built: R 4.6.2; aarch64-w64-mingw32; 2027-01-02 12:39:05 UTC; windows
+File: pak_0.11.2.9000-4-6.zip
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:4f327cffd294b1f0a45c2b4f9d1fd29bd030619f7d6f70a9770f60e38a541180
+OS: mingw32
+Arch: aarch64
+Path: ../../../../../../../mingw32/aarch64
+
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.4), R (<= 4.4.99)
+Imports: tools, utils
+License: GPL-3
+MD5sum: b14b286474f10f156ba80d1a3338c8a0
+Sha256: 6ba11fa8dde838ea2b6c1b70efebaac20ff2d1a0037778fa3b30373b433955df
+NeedsCompilation: no
+Built: R 4.4.3; aarch64-w64-mingw32; 2027-01-02 12:40:39 UTC; windows
+File: pak_0.11.2.9000-4-4.zip
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:6ba11fa8dde838ea2b6c1b70efebaac20ff2d1a0037778fa3b30373b433955df
+OS: mingw32
+Arch: aarch64
+Path: ../../../../../../../mingw32/aarch64
+
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.5), R (<= 4.5.99)
+Imports: tools, utils
+License: GPL-3
+MD5sum: 83a3f2d887fd832fe1580184dbfa2416
+Sha256: fd04669653df8b14c048272d13c7b8e086b6daab8e03694522b70b3e84870ece
+NeedsCompilation: no
+Built: R 4.5.3; aarch64-w64-mingw32; 2027-01-02 12:42:17 UTC; windows
+File: pak_0.11.2.9000-4-5.zip
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:fd04669653df8b14c048272d13c7b8e086b6daab8e03694522b70b3e84870ece
+OS: mingw32
+Arch: aarch64
+Path: ../../../../../../../mingw32/aarch64
+
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 4.7), R (<= 10.0.0)
+Imports: tools, utils
+License: GPL-3
+MD5sum: 600bdeb5024724be4ecddabd59813c9c
+Sha256: 13e72255b39af3cd4b939980c80a842f823cf47be8528985c041f9a94c0613f4
+NeedsCompilation: no
+Built: R 4.7.0; aarch64-w64-mingw32; 2027-01-02 12:41:57 UTC; windows
+File: pak_0.11.2.9000-4-7.zip
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:13e72255b39af3cd4b939980c80a842f823cf47be8528985c041f9a94c0613f4
+OS: mingw32
+Arch: aarch64
+Path: ../../../../../../../mingw32/aarch64

@@ -1,0 +1,29 @@
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 3.5), R (<= 3.5.99)
+Imports: tools, utils
+License: GPL-3
+MD5sum: 257c8b77228a1612b350c13a9e930aef
+Sha256: c7e0b00d650894d9041de223588ca19adcdc6e51987d4ccb8f6014bc2453df4d
+NeedsCompilation: no
+Built: R 3.5.3; x86_64-apple-darwin15.6.0; 2027-01-02 12:58:21 UTC; unix
+File: pak_0.11.2.9000_R-3-5_x86_64-darwin15.6.0.tgz
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:c7e0b00d650894d9041de223588ca19adcdc6e51987d4ccb8f6014bc2453df4d
+OS: darwin15.6.0
+Arch: x86_64
+Path: ../../../../../../../../darwin15.6.0/x86_64
+
+Package: pak
+Version: 0.11.2.9000
+Depends: R (>= 3.6), R (<= 10.0.0)
+Imports: tools, utils
+License: GPL-3
+MD5sum: 10c75e6e9d85d4371737be58e4b20466
+Sha256: e87d100834803869545f7333b6bac8bb60c2de394bd349ac518383b7cc3d087b
+NeedsCompilation: no
+Built: R 3.6.3; x86_64-apple-darwin15.6.0; 2027-01-01 14:20:08 UTC; unix
+File: pak_0.11.2.9000_R-3-6_x86_64-darwin15.6.0.tgz
+DownloadURL: https://ghcr.io/v2/r-lib/pak/blobs/sha256:e87d100834803869545f7333b6bac8bb60c2de394bd349ac518383b7cc3d087b
+OS: darwin15.6.0
+Arch: x86_64
+Path: ../../../../../../../../darwin15.6.0/x86_64
